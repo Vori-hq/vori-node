@@ -7,8 +7,10 @@ Node.js 18 or newer. No other packages. TypeScript types are included.
 ## Install
 
 ```bash
-npm install vori
+npm install https://github.com/Vori-hq/vori-node/archive/refs/tags/v0.1.0.tar.gz
 ```
+
+Install it only from this repository. VORI isn't on npm yet, so a package called `vori` there isn't ours.
 
 ## Create a payment
 
