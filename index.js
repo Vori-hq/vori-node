@@ -3,7 +3,7 @@
 // Node 18+, no packages. Docs: https://docs.vorihq.com
 const crypto = require("node:crypto");
 
-const VERSION = "0.1.0";
+const VERSION = "0.1.1";
 const MAX_WAIT = 10; // seconds: a longer Retry-After is thrown as RateLimitError instead of holding up your server
 const FIELDS = ["price", "currency", "accept", "chain", "asset", "amount", "reference", "return_url"];
 

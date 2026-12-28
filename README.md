@@ -7,17 +7,15 @@ Node.js 18 or newer. No other packages. TypeScript types are included.
 ## Install
 
 ```bash
-npm install https://github.com/Vori-hq/vori-node/archive/refs/tags/v0.1.0.tar.gz
+npm install @vori-hq/vori
 ```
-
-Install it only from this repository. VORI isn't on npm yet, so a package called `vori` there isn't ours.
 
 ## Create a payment
 
 Get a test key in your VORI wallet first: open your shop in the **Merchants** tab, then **Merchant settings**, **API keys** and **New test key**. Keep keys on your server, never in a web page or in git.
 
 ```js
-const { Vori } = require("vori"); // or: import { Vori } from "vori"
+const { Vori } = require("@vori-hq/vori"); // or: import { Vori } from "@vori-hq/vori"
 
 const vori = new Vori(process.env.GATEWAY_API_KEY);
 
@@ -53,7 +51,7 @@ These are the coins you can send. A live key takes real coins only, and a test k
 | Test: Tron Nile | `NILE` | `TRX`, `USDT` |
 | Test: Solana devnet | `SOLDEV` | `SOL`, `USDC` |
 
-Your shop can take the coins its wallet is set up for. VORI refuses the others with a message that says why. In code, the same list is `ASSETS`, from `require("vori")`.
+Your shop can take the coins its wallet is set up for. VORI refuses the others with a message that says why. In code, the same list is `ASSETS`, from `require("@vori-hq/vori")`.
 
 Prices and amounts are always strings, because numbers with decimals can lose digits.
 
@@ -63,7 +61,7 @@ VORI calls your server when a payment changes. Set the address and copy the sign
 
 ```js
 const express = require("express");
-const { parseWebhook, WebhookError } = require("vori");
+const { parseWebhook, WebhookError } = require("@vori-hq/vori");
 
 const app = express();
 
